@@ -1,12 +1,12 @@
 {
-  "cache_date": "2026-10-25T08:09:13.718845",
+  "cache_date": "2026-11-29T08:07:28.893065",
   "data": [
     {
-      "url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/releases/407338599",
-      "assets_url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/releases/407338599/assets",
-      "upload_url": "https://uploads.github.com/repos/BortonWrightonLabs/DRAM/releases/407338599/assets{?name,label}",
-      "html_url": "https://github.com/BortonWrightonLabs/DRAM/releases/tag/v2.0.0-beta39",
-      "id": 407338599,
+      "url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/releases/452141313",
+      "assets_url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/releases/452141313/assets",
+      "upload_url": "https://uploads.github.com/repos/BortonWrightonLabs/DRAM/releases/452141313/assets{?name,label}",
+      "html_url": "https://github.com/BortonWrightonLabs/DRAM/releases/tag/v2.0.0-beta45",
+      "id": 452141313,
       "author": {
         "login": "madeline-scyphers",
         "id": 93053005,
@@ -28,20 +28,20 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "node_id": "RE_kwDOCiVGq84YR35n",
-      "tag_name": "v2.0.0-beta39",
+      "node_id": "RE_kwDOCiVGq84a8yEB",
+      "tag_name": "v2.0.0-beta45",
       "target_commitish": "dev",
-      "name": "v2.0.0-beta39 Release",
+      "name": "v2.0.0-beta45 Release",
       "draft": false,
       "immutable": false,
       "prerelease": true,
-      "created_at": "2026-10-08T23:21:14Z",
-      "updated_at": "2026-10-08T23:22:07Z",
-      "published_at": "2026-10-08T23:22:07Z",
+      "created_at": "2026-11-20T01:02:45Z",
+      "updated_at": "2026-11-20T01:03:59Z",
+      "published_at": "2026-11-20T01:03:59Z",
       "assets": [],
-      "tarball_url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/tarball/v2.0.0-beta39",
-      "zipball_url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/zipball/v2.0.0-beta39",
-      "body": "## 2.0.0-beta39 - 2026-10-08\r\n\r\n[4594735](https://github.com/BortonWrightonLabs/DRAM/commit/45947355343e5e9261fd23c59e68c03434a49ece)...[bdcac80](https://github.com/BortonWrightonLabs/DRAM/commit/bdcac8056da8a0080d371a2366e6c8839ed5a1a0)\r\n\r\n### Bug Fixes\r\n\r\n- Decouple SUMMARIZE from ANNOTATE output through QC for annotations ([bc823d6](https://github.com/BortonWrightonLabs/DRAM/commit/bc823d6b35402dbad41a87d968ad2cbf753ad85b))\r\n\r\n  SUMMARIZE was reliant on ANNOTATIONS output directly, through the access\r\n  of ANNOTATE.out.ch_trna_combined (from QC), meaning --annotations\r\n  failed. Now these are decoupled, but QC still outputs to the ANNOTATE\r\n  output namespace.\r\n\r\n\r\n- No longer gen gff file, fixing dbcan output ([afd40b1](https://github.com/BortonWrightonLabs/DRAM/commit/afd40b1971bc38c5fc135126a2b4d22948c16a97))\r\n\r\n  DRAM no longer will try to generate a gff file from called genes. dbcan\r\n  CGC needs a gff file, so called genes can't run CGC anymore, but by\r\n  default we don't need CGC. Add option to save CGC output if users\r\n  want it, but only run CAZyme Annotation normally, and fall back to\r\n  CAZyme Annotation if users input called genes and try to save CGC.\r\n\r\n  antiSMASH can also not be ran with called genes anymore because it\r\n  also needs a gff file.\r\n\r\n\r\n\r\n### Documentation\r\n\r\n- Update rule parser docs ([bdcac80](https://github.com/BortonWrightonLabs/DRAM/commit/bdcac8056da8a0080d371a2366e6c8839ed5a1a0))\r\n\r\n\r\n\r\n### Features\r\n\r\n- Update common rules for traits, ag, and bgc. alias rules syntax ([59af0df](https://github.com/BortonWrightonLabs/DRAM/commit/59af0df029f749f7fb57ce1abb4f84f5537d7ef5))\r\n\r\n  Add alias syntax for rules parsing. Must use `@` now for alias.\r\n  Update traits, viz ag, and viz bgc with common rules.\r\n  traits now uses dram_viz directly and outputs df and heatmap\r\n\r\n\r\n- Update traits, rule_parser, and marine->aquatic ([52bb33c](https://github.com/BortonWrightonLabs/DRAM/commit/52bb33c39525f9b8db4b963ba0b0e82de5745507))\r\n"
+      "tarball_url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/tarball/v2.0.0-beta45",
+      "zipball_url": "https://api.github.com/repos/BortonWrightonLabs/DRAM/zipball/v2.0.0-beta45",
+      "body": "## 2.0.0-beta45 - 2026-11-20\r\n\r\n[87c1722](https://github.com/BortonWrightonLabs/DRAM/commit/87c17222c47545baf4cdc94d607c5e415776a473)...[cb3a926](https://github.com/BortonWrightonLabs/DRAM/commit/cb3a92689e494087ea89aac619e1ddb1452051e6)\r\n\r\n### Highlights\r\n\r\n- Fix bug where summary topic output excel book was being tabbed by the `topic_ecosystem`\r\n  column instead of by which sheet things came from.\r\n\r\n### Rules\r\n\r\n- Bump bin/rules to one worksheet per Summarize Sheet ([#556](https://github.com/BortonWrightonLabs/DRAM/pull/556)) ([cb3a926](https://github.com/BortonWrightonLabs/DRAM/commit/cb3a92689e494087ea89aac619e1ddb1452051e6))\r\n\r\n  Move bin/rules 93905d6 -> 1ba7c40. The snapshots were last recorded at\r\n  5254a0c (the earlier bump to 93905d6 didn't re-record them), so this\r\n  re-records the differences from 5254a0c..1ba7c40:\r\n\r\n  - 93905d6 (rules data): the gut antibiotic labels are renamed\r\n    (Sulfoamide -> Sulfonamide target-replacement, Aminoglycosde ->\r\n    Aminoglycoside efflux, Multidrug -> Multi drug efflux) and their rules\r\n    look up more Gene IDs. The derived ecosystem summaries gain rows (gut\r\n    865 -> 1011, eng_sys 1035 -> 1065). Every changed label is absent in\r\n    the OWC genomes.\r\n  - 1ba7c40 (outputs): each Summary Collection workbook has one worksheet\r\n    per Summarize Sheet (topic_summary.xlsx: assim, cell, energy, env)\r\n    instead of one per Group. Group stays a topic_ecosystem column. The\r\n    TSVs have a new `sheet` column, which replaces topic_ecosystem in the\r\n    derived ones, and the columns are reordered. The topic worksheets hold\r\n    the same 6819 rows as the old Group worksheets.\r\n  - f324105 (rules data): descriptions and whitespace only.\r\n\r\n  No Gene Count, Presence or Coverage changed: the DRAM1 and synthetic\r\n  value baselines pass unchanged, and there are no allowlist edits.\r\n  refine_values.py treats `sheet` as metadata, not a Genome.\r\n\r\n  BREAKING CHANGE: Summary workbooks name their worksheets after the\r\n  --topics/--ecos name or custom file stem instead of the Group, and the\r\n  derived Summary TSVs replace topic_ecosystem with `sheet`. With\r\n  --summarize, --sum_custom and --viz_custom file names must be valid\r\n  Excel worksheet names."
     }
   ]
 }
