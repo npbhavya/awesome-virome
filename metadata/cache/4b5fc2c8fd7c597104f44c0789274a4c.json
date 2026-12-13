@@ -1,12 +1,12 @@
 {
-  "cache_date": "2026-11-08T08:08:16.269686",
+  "cache_date": "2026-12-13T23:25:15.434796",
   "data": [
     {
-      "url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/releases/381126116",
-      "assets_url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/releases/381126116/assets",
-      "upload_url": "https://uploads.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/releases/381126116/assets{?name,label}",
-      "html_url": "https://github.com/EBI-Metagenomics/emg-viral-pipeline/releases/tag/v4.0.0",
-      "id": 381126116,
+      "url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/releases/463441432",
+      "assets_url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/releases/463441432/assets",
+      "upload_url": "https://uploads.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/releases/463441432/assets{?name,label}",
+      "html_url": "https://github.com/EBI-Metagenomics/emg-viral-pipeline/releases/tag/v4.1.0",
+      "id": 463441432,
       "author": {
         "login": "mberacochea",
         "id": 1123897,
@@ -28,21 +28,21 @@
         "user_view_type": "public",
         "site_admin": false
       },
-      "node_id": "RE_kwDOD37jYM4Wt4Xk",
-      "tag_name": "v4.0.0",
+      "node_id": "RE_kwDOD37jYM4bn44Y",
+      "tag_name": "v4.1.0",
       "target_commitish": "master",
-      "name": "v4.0.0",
+      "name": "v4.1.0",
       "draft": false,
       "immutable": false,
       "prerelease": false,
-      "created_at": "2026-09-08T12:24:23Z",
-      "updated_at": "2026-09-08T20:58:37Z",
-      "published_at": "2026-09-08T20:58:37Z",
+      "created_at": "2026-11-27T15:22:51Z",
+      "updated_at": "2026-11-30T13:53:12Z",
+      "published_at": "2026-11-30T13:53:12Z",
       "assets": [],
-      "tarball_url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/tarball/v4.0.0",
-      "zipball_url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/zipball/v4.0.0",
-      "body": "## [4.0.0] - [2026-08]\r\n\r\n### Removed\r\n- Mode `--assemble`. Pipeline now accepts only FASTA file as main input, no reads support anymore.\r\n- Mode `--onlyannotate`. Detection step has become mandatory.\r\n- Flag `--use_proteins`. There is no need to specify that flag anymore. Proteins can be provided in input `--samplesheet`. If nothing was provided per record - pipeline will run protein prediction step.\r\n- Argument `--fasta`. Input contigs should be provided only with `--samplesheet`.\r\n- `FILTER_PROTEINS_IN_CONTIGS` step\r\n- environment variable `CONTIGS` and `contig_number`\r\n- viral identifier from proteins headers. Now only contigs have `|viral_sequence` or `|prophage` identifiers\r\n\r\n### Replaced\r\n- `Prodigal` replaced with `pyrodigal`\r\n\r\n### Fixed\r\n- Download databases process. Separated each database input.\r\n- Changed protein-related steps to make protein-contig linkage from GFF file (ex. split_proteins, annotate, assign)\r\n- Bug in `write_gff` not publishing all proteins related to viral/prophage record.\r\n- Bug in `write_gff` not processing data if all inputs (quality, annotation and assignment) were not provided.\r\n\r\n### Added\r\n- `proteins_faa` and `proteins_gff` fields to input samplesheet. Now if user wants to provide already predicted proteins - those should be provided in `faa` **and** `gff` files.\r\n- **Proteins compatibility** step: checks validity of protein files + tests.\r\n- **Rename prodigal** step. Prodigal sometimes renamed proteins into `digit_digit` format in `ID=` field in GFF. Those records are renamed back to original protein name.\r\n- **GitHub actions**: linting, pytest, nf-test for subworkflow\r\n- **Docs**: development, output and usage. Simplified README, changed pipeline schema, added schema `.svg`\r\n- More unit tests\r\n- `requrements.txt`\r\n\r\n## New Contributors\r\n* @Ge94 made their first contribution in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/177\r\n\r\n**Full Changelog**: https://github.com/EBI-Metagenomics/emg-viral-pipeline/compare/v3.3.2...v4.0.0\r\n\r\n## What's Changed\r\n* chunk virfinder by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/174\r\n* Update database paths and a few configs by @Ge94 in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/177\r\n* Add proteins gff as pipeline input by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/172\r\n* fix rename missing output by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/180\r\n* Remove assembling by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/181\r\n* Fix/GitHub actions by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/185\r\n* Tests for protein subworkflows by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/184\r\n* Fix/remove --use_proteins by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/182\r\n* Remove not-determined filter by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/187\r\n* Don't rename the taxonomy results -- also remove failOnError on publish by @mberacochea in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/188\r\n* 4.0.0 release  by @KateSakharova in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/179\r\n* checkpoints for no cds sequences by @Ales-ibt in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/189\r\n\r\n## New Contributors\r\n* @Ge94 made their first contribution in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/177\r\n\r\n**Full Changelog**: https://github.com/EBI-Metagenomics/emg-viral-pipeline/compare/v3.3.2...v4.0.0",
-      "mentions_count": 4
+      "tarball_url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/tarball/v4.1.0",
+      "zipball_url": "https://api.github.com/repos/EBI-Metagenomics/emg-viral-pipeline/zipball/v4.1.0",
+      "body": "# [4.1.0] - [2026-11-27]\r\n\r\n## Fixed\r\n- Each contig is now in one category only. With VirSorter2, a contig could be a prophage (`PP`) and\r\n  also a high or low confidence contig (`HC` or `LC`), and the GFF had features for both. The\r\n  priority is now `HC` > `PP` > `LC`, the same as with VirSorter v1. Known limit: when a prophage\r\n  keeps no CDS, the contig is not in the GFF, also when a dropped `LC` call would have kept it.\r\n- GFF: CheckV rows are now linked by the full sequence ID, with the prophage suffix. Before, the\r\n  `LC` and `PP` rows of a contig used the same key, and the file order decided which CheckV values\r\n  each feature got.\r\n- GFF: each CDS is written once. A CDS inside a prophage region gets `PP`.\r\n- GFF: the `virify_quality` label now comes from the category file name. Before, a sequence with no\r\n  CheckV row got `unknown`.\r\n- High and low confidence viral contigs from VirSorter2 now hold the full assembly contig. Before,\r\n  `*_original.fasta` had the VirSorter2-trimmed sequence under the full contig name, so the FASTA\r\n  did not agree with the proteins, the annotation and the GFF region. CheckV now runs on the same\r\n  sequence as the annotation.\r\n- Pipeline no longer fails when a predicted viral contig has no proteins. `split_proteins` now always\r\n  writes its per-category GFF, instead of skipping it when nothing matched and leaving `SPLIT_PROTEINS`\r\n  without a declared output.\r\n- Viral contigs with no proteins are no longer silently lost. They are discarded deliberately and\r\n  listed in a per-step `*_no_proteins.tsv` report, published to `08-final` with `--publish_all` and\r\n  only written when that step actually dropped a contig.\r\n\r\n## Added\r\n- **Filter contigs without proteins** step: contigs with no CDS in the proteins GFF are dropped before\r\n  the viral prediction tools run. As a side effect, samples whose supplied proteins do not match their\r\n  assembly no longer run the detection tools before being discarded.\r\n- Categories left with no proteins after prophage coordinate filtering are dropped before annotation.\r\n  A prophage interval can contain no CDS even on a protein-rich contig, and neither `seqkit split2`\r\n  nor `hmmsearch` tolerates an empty protein FASTA.\r\n- A warning when every viral category of a sample loses all of its proteins, since such a sample\r\n  produces no final GFF.\r\n- nf-test coverage for `SPLIT_PROTEINS` and the new `FILTER_NO_PROTEINS` module, and unit tests for the\r\n  `--output-gff` output, which was previously untested.\r\n- `08-final/<id>_detection_evidence.tsv`, always published: one row per `HC`, `LC` and `PP`\r\n  sequence, with the rule that set its category, the calls that VIRify did not keep\r\n  (`dropped_calls`), and the VirFinder, PPR-Meta and CheckV values.\r\n- Docs: the GFF attributes, and how VIRify selects one category when the prediction tools disagree.\r\n\r\n## Changed\r\n- The CheckV summaries (`07-checkv`) and the detection tool results in `01-predictions` are now\r\n  always published, not only with `--publish_all`: the VirSorter2 score, boundary and metadata\r\n  tables, `virfinder/<id>_virfinder.tsv` and `pprmeta/<id>_pprmeta.csv`.\r\n- VirFinder and PPR-Meta results are now published as one table per sample, merged from the\r\n  assembly chunks. The per-chunk files are no longer published.\r\n\r\n## Pull Requests\r\n* Virsorter2 full viral seqs by @mberacochea in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/192\r\n* Bugfix/gff overlapping categories by @mberacochea in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/196\r\n* Publish the tools detection tables - bump version by @mberacochea in https://github.com/EBI-Metagenomics/emg-viral-pipeline/pull/197",
+      "mentions_count": 1
     }
   ]
 }
